@@ -1,0 +1,1 @@
+{"name":"gerenciador-projetos","version":"1.0.0","scripts":{"start":"node src/app.js"},"dependencies":{"express":"^4.21.2","mysql2":"^3.12.0","axios":"^1.7.9","dotenv":"^16.4.7"}}
